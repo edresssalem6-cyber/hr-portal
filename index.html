@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>طاقم — انتقلنا</title>
+<meta name="robots" content="noindex">
+<script>
+(function(){
+  var NEW='https://taqam-hr.github.io/hr-portal/';
+  var rest=location.pathname.replace(/^\/hr-portal\/?/,'');
+  var to=NEW+rest+location.search+location.hash;
+  try{ if(navigator.serviceWorker) navigator.serviceWorker.getRegistrations().then(function(rs){ rs.forEach(function(r){ r.unregister(); }); }); }catch(e){}
+  try{ if(window.caches) caches.keys().then(function(ks){ ks.forEach(function(k){ caches.delete(k); }); }); }catch(e){}
+  location.replace(to);
+  window.__to=to;
+})();
+</script>
+<style>body{font-family:system-ui,'Segoe UI',Tahoma,sans-serif;background:#f4f7f6;color:#0b2b28;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}a{color:#0f766e;font-weight:700}</style>
+</head><body>
+<div><p>انتقلت بوابة طاقم إلى عنوان جديد… جارٍ التحويل</p><p>The portal has moved — redirecting…</p>
+<p><a id="go" href="https://taqam-hr.github.io/hr-portal/">اضغط هنا إن لم يتم التحويل · Click here</a></p></div>
+<script>try{document.getElementById('go').href=window.__to;}catch(e){}</script>
+</body></html>
